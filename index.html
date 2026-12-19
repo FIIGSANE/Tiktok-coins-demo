@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok Coins Demo</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#101014;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+header{
+ padding:25px;
+ background:#19191f;
+ font-size:25px;
+ font-weight:bold;
+ border-bottom:2px solid #fe2c55;
+}
+.demo{
+ background:#fe2c55;
+ padding:8px;
+ font-weight:bold;
+}
+h1{margin-top:35px}
+.balance{
+ background:#22222b;
+ margin:25px auto;
+ padding:25px;
+ border-radius:15px;
+ max-width:350px;
+ font-size:24px;
+}
+.coins{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:15px;
+ padding:20px;
+ max-width:500px;
+ margin:auto;
+}
+.card{
+ background:#22222b;
+ padding:25px 10px;
+ border-radius:15px;
+ border:1px solid #444;
+}
+.card h2{color:#ffd34e}
+button{
+ background:#fe2c55;
+ color:white;
+ border:0;
+ padding:12px 25px;
+ border-radius:8px;
+ font-weight:bold;
+}
+button:active{opacity:.7}
+footer{
+ padding:30px;
+ color:#aaa;
+ font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<header>♪ TikTok Coins</header>
+<div class="demo">DEMO WEBSITE — NOT REAL COINS</div>
+
+<h1>🪙 Get TikTok Coins</h1>
+<p>Choose a demo coin package</p>
+
+<div class="balance">
+ Your Demo Balance<br>
+ <span id="balance">1,000</span> 🪙
+</div>
+
+<div class="coins">
+ <div class="card">
+  <h2>🪙 70</h2>
+  <button onclick="add(70)">Try Demo</button>
+ </div>
+ <div class="card">
+  <h2>🪙 350</h2>
+  <button onclick="add(350)">Try Demo</button>
+ </div>
+ <div class="card">
+  <h2>🪙 700</h2>
+  <button onclick="add(700)">Try Demo</button>
+ </div>
+ <div class="card">
+  <h2>🪙 1400</h2>
+  <button onclick="add(1400)">Try Demo</button>
+ </div>
+</div>
+
+<footer>
+This is a demonstration only.<br>
+No real TikTok Coins are purchased or delivered.
+</footer>
+
+<script>
+let balance=1000;
+function add(amount){
+ balance+=amount;
+ document.getElementById("balance").textContent=
+ balance.toLocaleString();
+ alert("Demo only! No real coins were sent.");
+}
+</script>
+
+</body>
+</html>
